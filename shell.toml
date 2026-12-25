@@ -1,5 +1,5 @@
 # Azure Desert (蒼漠澄空): Omarchy Shell surface tokens
-# Abyssal umber ground, dark earth panels, luminous sky blue focus,
+# Shaded umber ground, deep rock bar, luminous sky blue focus,
 # sunlit caprock highlights, and warm terracotta alerts.
 
 [bar]
@@ -18,7 +18,7 @@ active-border-foreground = "#7396be"
 [controls]
 normal-color = "#f0e8d8"
 normal-fill-alpha = 0.05
-normal-border = "#4f4037"
+normal-border = "#5a493e"
 normal-border-width = 1
 normal-border-alpha = 0.65
 hover-cursor-color = "#8ca9ca"
@@ -47,7 +47,7 @@ scale-with-font = true
 base-size = 12
 
 [popups]
-background = "#28201b"
+background = "#382d26"
 background-alpha = 0.94
 text = "#f0e8d8"
 border = "hyprland.active-border"
@@ -55,14 +55,14 @@ border-alpha = 1.0
 border-width = 1
 
 [tooltip]
-background = "#28201b"
+background = "#382d26"
 background-alpha = 0.96
 text = "#f0e8d8"
-border = "#4f4037"
+border = "#5a493e"
 border-alpha = 0.95
 
 [notifications]
-background = "#28201b"
+background = "#382d26"
 background-alpha = 0.92
 text = "#f0e8d8"
 border = "#7396be"
@@ -71,52 +71,52 @@ border-width = 2
 countdown = "#dda06b"
 
 [launcher]
-background = "#1c1613"
+background = "#28201b"
 background-alpha = 0.94
 text = "#f0e8d8"
 border = "#7396be"
 border-alpha = 0.95
-scrim = "#0f0b09"
+scrim = "#15100d"
 scrim-alpha = 0.55
-selected-background = "#382d26"
+selected-background = "#4f4037"
 selected-background-alpha = 0.92
 selected-text = "#f0e8d8"
 selected-border = "#7396be"
 selected-border-alpha = 0.90
 
 [menu]
-background = "#1c1613"
+background = "#28201b"
 background-alpha = 0.94
 text = "#f0e8d8"
-border = "#4f4037"
+border = "#5a493e"
 border-alpha = 0.95
-scrim = "#0f0b09"
+scrim = "#15100d"
 scrim-alpha = 0.50
-selected-background = "#382d26"
+selected-background = "#4f4037"
 selected-background-alpha = 0.90
 selected-text = "#f0e8d8"
 selected-border = "#7396be"
 selected-border-alpha = 0.85
 
 [polkit]
-background = "#1c1613"
+background = "#28201b"
 background-alpha = 0.95
 text = "#f0e8d8"
 text-error = "#c98452"
 border = "hyprland.active-border"
 border-error = "#c98452"
 border-alpha = 1.0
-scrim = "#0f0b09"
+scrim = "#15100d"
 scrim-alpha = 0.55
 accent = "#7396be"
 
 [lock]
-background = "#1c1613"
+background = "#28201b"
 background-alpha = 0.84
 text = "#f0e8d8"
 placeholder = "#b4c5d6"
 text-error = "#c98452"
-border = "#4f4037"
+border = "#5a493e"
 border-active = "#7396be"
 border-error = "#c98452"
 border-alpha = 1.0
@@ -124,10 +124,10 @@ selection = "#7396be"
 selection-alpha = 0.45
 
 [image-picker]
-scrim = "#0f0b09"
+scrim = "#15100d"
 scrim-alpha = 0.48
 text = "#f0e8d8"
 selected-border = "#7396be"
 selected-border-alpha = 1.0
-unselected-border = "#4f4037"
+unselected-border = "#5a493e"
 unselected-border-alpha = 0.50

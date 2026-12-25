@@ -7,9 +7,9 @@ A sky-dominant desert dark theme for [Omarchy Linux](https://omarchy.org/) 4.6, 
 [![Omarchy 4.6](https://img.shields.io/badge/Omarchy-4.6-7396BE?style=flat-square&labelColor=28201B)](https://omarchy.org/)
 [![Dark theme](https://img.shields.io/badge/Mode-Desert%20Dark-DDA06B?style=flat-square&labelColor=28201B)](#color-palette)
 [![WCAG 2.1 checked](https://img.shields.io/badge/WCAG%202.1-AAA%20text-8CA9CA?style=flat-square&labelColor=28201B)](#color-palette)
-[![Ghostty theme](https://img.shields.io/badge/Ghostty-Theme-5E88B7?style=flat-square&labelColor=28201B)](#ghostty-theme)
+[![Ghostty theme](https://img.shields.io/badge/Ghostty-Theme-648EBD?style=flat-square&labelColor=28201B)](#ghostty-theme)
 [![Fastfetch layout](https://img.shields.io/badge/Fastfetch-Pixel%20Art-C98452?style=flat-square&labelColor=28201B)](#fastfetch-layout)
-[![Animated wallpaper](https://img.shields.io/badge/Wallpaper-Animated%20Loop-B37B56?style=flat-square&labelColor=28201B)](#animated-wallpaper-and-intro)
+[![Animated wallpaper](https://img.shields.io/badge/Wallpaper-Animated%20Loop-B67E59?style=flat-square&labelColor=28201B)](#animated-wallpaper-and-intro)
 [![MIT License](https://img.shields.io/badge/License-MIT-8E8C8E?style=flat-square&labelColor=28201B)](LICENSE)
 
 </div>
@@ -62,48 +62,48 @@ The switch works for every Omarchy theme with an animated wallpaper. It stays se
 
 Each color comes from region samples of the wallpaper: zenith sky, horizon haze, sunlit caprock, terracotta cliffs, and deep foreground rock shadows. Two midtones (`blue` and `magenta`) receive small lightness adjustments along their sampled OKLCH hue angles so every normal terminal color meets WCAG 2.1 AA.
 
-Primary text reaches 14.69:1 on the base canvas, which passes WCAG 2.1 AAA. Selected text reaches 10.97:1 on the selection background. Every normal ANSI color passes AA (4.5:1) on the canvas and on the bar. Every bright ANSI color passes 3:1.
+Primary text reaches 13.13:1 on the base canvas, which passes WCAG 2.1 AAA. Selected text reaches 8.13:1 on the selection background. Every normal ANSI color passes AA (4.5:1) on the canvas and on the bar. Every bright ANSI color passes 3:1.
 
 ### Surfaces, text, and borders
 
 | Token | Use | Hex | OKLCH | On canvas | On bar | Artwork source |
 |---|---|---|---|---|---|---|
-| `background` | Main canvas | `#1C1613` | `oklch(0.206 0.0114 48.1)` | 1.00:1 | 1.06:1 | Deepest foreground rock shadow |
-| `dark_background` | Recessed panels and Chromium frame | `#15100D` | `oklch(0.178 0.0104 52.8)` | 1.06:1 | 1.00:1 | Deep rock crevice |
-| `darker_background` | Scrims and tracks | `#0F0B09` | `oklch(0.154 0.0082 48.5)` | 1.09:1 | 1.04:1 | Deepest cliff shadow |
-| `lighter_background` | Popups, tooltips, and cards | `#28201B` | `oklch(0.251 0.0154 53.8)` | 1.12:1 | 1.18:1 | Shaded foreground earth |
-| `selection` | Selected text and active rows | `#382D26` | `oklch(0.307 0.0203 54.2)` | 1.34:1 | 1.41:1 | Roasted slate-umber ledge |
-| `selection_foreground` | Text on a selection | `#F0E8D8` | `oklch(0.933 0.0230 84.6)` | 14.69:1 | 15.51:1 | Left horizon glow |
-| `foreground` | Primary text | `#F0E8D8` | `oklch(0.933 0.0230 84.6)` | 14.69:1 | 15.51:1 | Left horizon glow |
-| `bright_foreground` | High-emphasis text | `#E8ECF0` | `oklch(0.941 0.0069 247.9)` | 15.07:1 | 15.91:1 | High sunlit cloud wisp |
-| `light_foreground` | Secondary text | `#B4C5D6` | `oklch(0.816 0.0304 248.2)` | 10.14:1 | 10.70:1 | Lower sky gradient |
-| `muted` | Comments and dim labels | `#8E8C8E` | `oklch(0.642 0.0037 325.6)` | 5.36:1 | 5.66:1 | Far-left mesa haze |
-| `accent` | Focus, active workspace, and icons | `#7396BE` | `oklch(0.662 0.0715 252.2)` | 5.82:1 | 6.15:1 | Upper-mid cerulean sky |
-| active border, start | Focused window | `#7396BE` | `oklch(0.662 0.0715 252.2)` | 5.82:1 | 6.15:1 | Luminous sky blue |
-| active border, end | Focused window | `#DDA06B` | `oklch(0.753 0.1003 61.4)` | 7.94:1 | 8.38:1 | Sunlit mesa caprock |
-| inactive border | Unfocused windows and dividers | `#4F4037` | `oklch(0.385 0.0257 52.7)` | 1.81:1 | 1.91:1 | Shadowed sandstone |
+| `background` | Main canvas | `#28201B` | `oklch(0.251 0.0154 53.8)` | 1.00:1 | 1.12:1 | Shaded foreground earth |
+| `dark_background` | Top bar, recessed panels, and Chromium frame | `#1C1613` | `oklch(0.206 0.0114 48.1)` | 1.12:1 | 1.00:1 | Deepest foreground rock shadow |
+| `darker_background` | Scrims and tracks | `#15100D` | `oklch(0.178 0.0104 52.8)` | 1.18:1 | 1.06:1 | Deep rock crevice |
+| `lighter_background` | Popups, tooltips, and cards | `#382D26` | `oklch(0.307 0.0203 54.2)` | 1.20:1 | 1.34:1 | Roasted slate-umber ledge |
+| `selection` | Selected text and active rows | `#4F4037` | `oklch(0.385 0.0257 52.7)` | 1.62:1 | 1.81:1 | Shadowed sandstone |
+| `selection_foreground` | Text on a selection | `#F0E8D8` | `oklch(0.933 0.0230 84.6)` | 13.13:1 | 14.69:1 | Left horizon glow |
+| `foreground` | Primary text | `#F0E8D8` | `oklch(0.933 0.0230 84.6)` | 13.13:1 | 14.69:1 | Left horizon glow |
+| `bright_foreground` | High-emphasis text | `#E8ECF0` | `oklch(0.941 0.0069 247.9)` | 13.47:1 | 15.07:1 | High sunlit cloud wisp |
+| `light_foreground` | Secondary text | `#B4C5D6` | `oklch(0.816 0.0304 248.2)` | 9.06:1 | 10.14:1 | Lower sky gradient |
+| `muted` | Comments and dim labels | `#8E8C8E` | `oklch(0.642 0.0037 325.6)` | 4.79:1 | 5.36:1 | Far-left mesa haze |
+| `accent` | Focus, active workspace, and icons | `#7396BE` | `oklch(0.662 0.0715 252.2)` | 5.21:1 | 5.82:1 | Upper-mid cerulean sky |
+| active border, start | Focused window | `#7396BE` | `oklch(0.662 0.0715 252.2)` | 5.21:1 | 5.82:1 | Luminous sky blue |
+| active border, end | Focused window | `#DDA06B` | `oklch(0.753 0.1003 61.4)` | 7.10:1 | 7.94:1 | Sunlit mesa caprock |
+| inactive border | Unfocused windows and dividers | `#5A493E` | `oklch(0.420 0.0292 54.6)` | 1.87:1 | 2.09:1 | Weathered sandstone |
 
 ### Terminal colors
 
 | Slot | Name | Hex | OKLCH | On canvas | On bar | Artwork source |
 |---|---|---|---|---|---|---|
-| `1` | Red | `#C98452` | `oklch(0.674 0.1077 55.7)` | 5.88:1 | 6.21:1 | Sunlit terracotta cliffs |
-| `2` | Green | `#8CA9CA` | `oklch(0.725 0.0580 251.9)` | 7.36:1 | 7.77:1 | Mid-sky powder cerulean |
-| `3` | Yellow | `#DDA06B` | `oklch(0.753 0.1003 61.4)` | 7.94:1 | 8.38:1 | Sunlit right mesa ridge |
-| `4` | Blue | `#5E88B7` | `oklch(0.615 0.0856 252.0)` | 4.84:1 | 5.11:1 | Top-right zenith sky |
-| `5` | Magenta | `#B37B56` | `oklch(0.632 0.0869 54.0)` | 5.01:1 | 5.29:1 | Midground cinnamon ochre |
-| `6` | Cyan | `#7396BE` | `oklch(0.662 0.0715 252.2)` | 5.82:1 | 6.15:1 | Upper-mid cerulean sky |
-| `8` | Bright black | `#8E8C8E` | `oklch(0.642 0.0037 325.6)` | 5.36:1 | 5.66:1 | Far-left mesa haze |
-| `9` | Bright red | `#DDA06B` | `oklch(0.753 0.1003 61.4)` | 7.94:1 | 8.38:1 | Sunlit mesa caprock |
-| `10` | Bright green | `#B4C5D6` | `oklch(0.816 0.0304 248.2)` | 10.14:1 | 10.70:1 | Misty sky ice |
-| `11` | Bright yellow | `#E8C097` | `oklch(0.833 0.0710 67.3)` | 10.58:1 | 11.17:1 | Sunlit sandstone rim |
-| `12` | Bright blue | `#7396BE` | `oklch(0.662 0.0715 252.2)` | 5.82:1 | 6.15:1 | Luminous sky blue |
-| `13` | Bright magenta | `#C98452` | `oklch(0.674 0.1077 55.7)` | 5.88:1 | 6.21:1 | Warm terracotta cliffs |
-| `14` | Bright cyan | `#B4C5D6` | `oklch(0.816 0.0304 248.2)` | 10.14:1 | 10.70:1 | Misty sky ice |
-| `orange` | Orange | `#D4915D` | `oklch(0.712 0.1060 57.8)` | 6.82:1 | 7.20:1 | Warm cliff strata |
-| `brown` | Brown | `#AE7E60` | `oklch(0.634 0.0735 53.0)` | 5.07:1 | 5.35:1 | Valley floor sandstone |
+| `1` | Red | `#C98452` | `oklch(0.674 0.1077 55.7)` | 5.26:1 | 5.88:1 | Sunlit terracotta cliffs |
+| `2` | Green | `#8CA9CA` | `oklch(0.725 0.0580 251.9)` | 6.58:1 | 7.36:1 | Mid-sky powder cerulean |
+| `3` | Yellow | `#DDA06B` | `oklch(0.753 0.1003 61.4)` | 7.10:1 | 7.94:1 | Sunlit right mesa ridge |
+| `4` | Blue | `#648EBD` | `oklch(0.635 0.0850 251.9)` | 4.68:1 | 5.24:1 | Top-right zenith sky |
+| `5` | Magenta | `#B67E59` | `oklch(0.641 0.0867 54.0)` | 4.66:1 | 5.21:1 | Midground cinnamon ochre |
+| `6` | Cyan | `#7396BE` | `oklch(0.662 0.0715 252.2)` | 5.21:1 | 5.82:1 | Upper-mid cerulean sky |
+| `8` | Bright black | `#8E8C8E` | `oklch(0.642 0.0037 325.6)` | 4.79:1 | 5.36:1 | Far-left mesa haze |
+| `9` | Bright red | `#DDA06B` | `oklch(0.753 0.1003 61.4)` | 7.10:1 | 7.94:1 | Sunlit mesa caprock |
+| `10` | Bright green | `#B4C5D6` | `oklch(0.816 0.0304 248.2)` | 9.06:1 | 10.14:1 | Misty sky ice |
+| `11` | Bright yellow | `#E8C097` | `oklch(0.833 0.0710 67.3)` | 9.46:1 | 10.58:1 | Sunlit sandstone rim |
+| `12` | Bright blue | `#7396BE` | `oklch(0.662 0.0715 252.2)` | 5.21:1 | 5.82:1 | Luminous sky blue |
+| `13` | Bright magenta | `#C98452` | `oklch(0.674 0.1077 55.7)` | 5.26:1 | 5.88:1 | Warm terracotta cliffs |
+| `14` | Bright cyan | `#B4C5D6` | `oklch(0.816 0.0304 248.2)` | 9.06:1 | 10.14:1 | Misty sky ice |
+| `orange` | Orange | `#D4915D` | `oklch(0.712 0.1060 57.8)` | 6.10:1 | 6.82:1 | Warm cliff strata |
+| `brown` | Brown | `#AE7E60` | `oklch(0.634 0.0735 53.0)` | 4.54:1 | 5.07:1 | Valley floor sandstone |
 
-In the Ghostty theme, slot `0` is `#28201B` (dark earth). Slots `7` and `15` are `#F0E8D8` (horizon ivory) and `#E8ECF0` (cloud wisp).
+In the Ghostty theme, slot `0` is `#382D26` (roasted umber). Slots `7` and `15` are `#F0E8D8` (horizon ivory) and `#E8ECF0` (cloud wisp).
 
 ## Install
 

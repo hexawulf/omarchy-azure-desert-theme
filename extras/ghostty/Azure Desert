@@ -1,5 +1,5 @@
 # Azure Desert (蒼漠澄空): standalone dark theme for Ghostty
-# Abyssal umber ground (#1C1613), horizon ivory text (#F0E8D8), sunlit caprock
+# Shaded umber ground (#28201B), horizon ivory text (#F0E8D8), sunlit caprock
 # cursor (#DDA06B), luminous sky blue accents, and warm terracotta cliffs.
 #
 # Install:
@@ -9,24 +9,24 @@
 # Activate in ~/.config/ghostty/config:
 #   theme = Azure Desert
 
-background = #1C1613
+background = #28201B
 foreground = #F0E8D8
 
 cursor-color = #DDA06B
-cursor-text = #1C1613
+cursor-text = #28201B
 
-selection-background = #382D26
+selection-background = #4F4037
 selection-foreground = #F0E8D8
 
-split-divider-color = #4F4037
+split-divider-color = #5A493E
 
 # Normal colors (0-7)
-palette = 0=#28201B
+palette = 0=#382D26
 palette = 1=#C98452
 palette = 2=#8CA9CA
 palette = 3=#DDA06B
-palette = 4=#5E88B7
-palette = 5=#B37B56
+palette = 4=#648EBD
+palette = 5=#B67E59
 palette = 6=#7396BE
 palette = 7=#F0E8D8
 

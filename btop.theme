@@ -1,9 +1,9 @@
 # Azure Desert (蒼漠澄空): btop dark theme
-# Abyssal umber ground, shadowed sandstone boxes, sky-blue telemetry gradients,
+# Shaded umber ground, weathered sandstone boxes, sky-blue telemetry gradients,
 # and sunlit caprock to warm terracotta peak thresholds.
 
 # Main background
-theme[main_bg]="#1c1613"
+theme[main_bg]="#28201b"
 
 # Main text color
 theme[main_fg]="#f0e8d8"
@@ -15,7 +15,7 @@ theme[title]="#b4c5d6"
 theme[hi_fg]="#dda06b"
 
 # Background color of selected item in processes box
-theme[selected_bg]="#382d26"
+theme[selected_bg]="#4f4037"
 
 # Foreground color of selected item in processes box
 theme[selected_fg]="#f0e8d8"
@@ -27,7 +27,7 @@ theme[inactive_fg]="#8e8c8e"
 theme[graph_text]="#b4c5d6"
 
 # Background color of the percentage meters
-theme[meter_bg]="#28201b"
+theme[meter_bg]="#382d26"
 
 # Misc colors for processes box
 theme[proc_misc]="#7396be"
@@ -36,10 +36,10 @@ theme[proc_misc]="#7396be"
 theme[cpu_box]="#7396be"
 theme[mem_box]="#8ca9ca"
 theme[net_box]="#dda06b"
-theme[proc_box]="#4f4037"
+theme[proc_box]="#5a493e"
 
 # Box divider line and small boxes line color
-theme[div_line]="#4f4037"
+theme[div_line]="#5a493e"
 
 # Temperature graph color (Luminous Sky -> Sunlit Caprock -> Warm Terracotta)
 theme[temp_start]="#7396be"
@@ -47,12 +47,12 @@ theme[temp_mid]="#dda06b"
 theme[temp_end]="#c98452"
 
 # CPU graph colors (Zenith Cerulean -> Luminous Sky -> Misty Sky Ice)
-theme[cpu_start]="#567fad"
+theme[cpu_start]="#648ebd"
 theme[cpu_mid]="#7396be"
 theme[cpu_end]="#b4c5d6"
 
 # Mem/Disk free meter (Zenith Cerulean -> Powder Cerulean -> Misty Sky Ice)
-theme[free_start]="#567fad"
+theme[free_start]="#648ebd"
 theme[free_mid]="#8ca9ca"
 theme[free_end]="#b4c5d6"
 
@@ -69,29 +69,29 @@ theme[available_end]="#f0e8d8"
 # Mem/Disk used meter (Sunlit Caprock -> Warm Terracotta -> Cinnamon Ochre)
 theme[used_start]="#dda06b"
 theme[used_mid]="#c98452"
-theme[used_end]="#b37b56"
+theme[used_end]="#b67e59"
 
 # Download graph colors (Zenith Cerulean -> Luminous Sky -> Misty Sky Ice)
-theme[download_start]="#567fad"
+theme[download_start]="#648ebd"
 theme[download_mid]="#7396be"
 theme[download_end]="#b4c5d6"
 
 # Upload graph colors (Cinnamon Ochre -> Sunlit Caprock -> Horizon Ivory)
-theme[upload_start]="#b37b56"
+theme[upload_start]="#b67e59"
 theme[upload_mid]="#dda06b"
 theme[upload_end]="#f0e8d8"
 
 # Process box color gradient for threads, mem and cpu usage
-theme[process_start]="#567fad"
+theme[process_start]="#648ebd"
 theme[process_mid]="#7396be"
 theme[process_end]="#dda06b"
 
-# Graph gradient colors (deep rock shadows through cerulean sky to sunlit caprock)
-theme[gradient_color_0]="#1c1613"
-theme[gradient_color_1]="#28201b"
-theme[gradient_color_2]="#382d26"
-theme[gradient_color_3]="#4f4037"
-theme[gradient_color_4]="#567fad"
+# Graph gradient colors (shaded earth through cerulean sky to sunlit caprock)
+theme[gradient_color_0]="#28201b"
+theme[gradient_color_1]="#382d26"
+theme[gradient_color_2]="#4f4037"
+theme[gradient_color_3]="#5a493e"
+theme[gradient_color_4]="#648ebd"
 theme[gradient_color_5]="#7396be"
 theme[gradient_color_6]="#8ca9ca"
 theme[gradient_color_7]="#dda06b"
