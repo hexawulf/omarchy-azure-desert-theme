@@ -1,0 +1,44 @@
+# Azure Desert (蒼漠澄空): a sky-dominant desert dark theme for Omarchy 4.6
+# Sampled from backgrounds/01-azure-desert.jpeg: abyssal foreground rock shadows,
+# cerulean zenith sky, misty horizon ivory, sunlit sandstone caprock, and warm terracotta cliffs.
+mode = "dark"
+
+accent = "#7396be"
+selection = "#382d26"
+selection_foreground = "#f0e8d8"
+muted = "#8e8c8e"
+
+# Active border: luminous sky blue (#7396be) into sunlit caprock (#dda06b).
+# Inactive border: shadowed sandstone (#4f4037).
+hyprland_active_border = "rgba(7396beee) rgba(dda06bee) 45deg"
+hyprland_inactive_border = "rgba(4f4037cc)"
+
+background = "#1c1613"
+dark_background = "#15100d"
+darker_background = "#0f0b09"
+lighter_background = "#28201b"
+
+foreground = "#f0e8d8"
+dark_foreground = "#8e8c8e"
+light_foreground = "#b4c5d6"
+bright_foreground = "#e8ecf0"
+
+red = "#c98452"
+yellow = "#dda06b"
+orange = "#d4915d"
+green = "#8ca9ca"
+cyan = "#7396be"
+blue = "#5e88b7"
+magenta = "#b37b56"
+brown = "#ae7e60"
+
+bright_red = "#dda06b"
+bright_yellow = "#e8c097"
+bright_green = "#b4c5d6"
+bright_cyan = "#b4c5d6"
+bright_blue = "#7396be"
+bright_magenta = "#c98452"
+
+icon_mark = "#7396be"
+splash_accent = "#7396be"
+splash_foreground = "#f0e8d8"
