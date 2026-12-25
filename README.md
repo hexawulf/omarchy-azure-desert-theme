@@ -2,7 +2,7 @@
 
 # Azure Desert — 蒼漠澄空
 
-A sky-dominant desert dark theme for [Omarchy Linux](https://omarchy.org/) 4.6, anchored to stratified sandstone mesas under a wide cerulean sky. It includes an animated wallpaper and intro, a standalone [Ghostty](https://ghostty.org/) theme, and a pixel-art [Fastfetch](https://github.com/fastfetch-cli/fastfetch) layout.
+A dark desert theme for [Omarchy Linux](https://omarchy.org/) 4.6, drawn from layered sandstone mesas under a wide cerulean sky. It includes an animated wallpaper and intro, a standalone [Ghostty](https://ghostty.org/) theme, and a pixel-art [Fastfetch](https://github.com/fastfetch-cli/fastfetch) layout.
 
 [![Omarchy 4.6](https://img.shields.io/badge/Omarchy-4.6-7396BE?style=flat-square&labelColor=28201B)](https://omarchy.org/)
 [![Dark theme](https://img.shields.io/badge/Mode-Desert%20Dark-DDA06B?style=flat-square&labelColor=28201B)](#color-palette)
@@ -18,9 +18,9 @@ A sky-dominant desert dark theme for [Omarchy Linux](https://omarchy.org/) 4.6, 
 
 ## The basin
 
-Far beyond the last ridge, wind and dry seasons cut a wide valley into layered red stone. Two flat mesas rise on the east side of the basin. Afternoon light hits their upper ledges and turns the sandstone gold and terracotta. Below the cliffs, a dry wash winds past eroded mounds toward distant grey plateaus on the far horizon.
+Wind and dry seasons cut a wide valley into layered red stone. Two flat mesas rise on the east side of the basin. Afternoon light hits their upper ledges and turns the sandstone gold and terracotta. Below the cliffs, a dry wash winds past eroded mounds toward grey plateaus on the far horizon.
 
-Overhead, clear air fills most of the view. The sky deepens from pale ivory near the left rim to cool cerulean near the zenith, broken only by thin white clouds. In the foreground, a low rock outcrop casts deep umber shade across the valley floor. That cool shadow anchors the dark surfaces of the desktop, while the open sky and sunlit cliffs supply every accent.
+Clear sky fills most of the view. It shifts from pale ivory near the left horizon to cool cerulean near the top. Thin white clouds cross the lower sky. In the foreground, a low rock outcrop casts deep umber shade over the valley floor. That warm shadow sets the dark desktop surfaces. The open sky and sunlit cliffs supply the accents.
 
 ## Gallery
 
