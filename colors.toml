@@ -1,6 +1,7 @@
-# Azure Desert (蒼漠澄空): a sky-dominant desert dark theme for Omarchy 4.6
+# Azure Desert (蒼漠澄空): a dusk-sky desert dark theme for Omarchy 4.6
 # Sampled from backgrounds/01-azure-desert.jpeg: shaded foreground earth,
-# cerulean zenith sky, misty horizon ivory, sunlit sandstone caprock, and warm terracotta cliffs.
+# deep twilight cerulean sky, golden horizon ivory, sunlit sandstone caprock,
+# canyon crimson clay, desert sage, and mineral turquoise.
 mode = "dark"
 
 accent = "#7396be"
@@ -23,21 +24,21 @@ dark_foreground = "#8e8c8e"
 light_foreground = "#b4c5d6"
 bright_foreground = "#e8ecf0"
 
-red = "#c98452"
+red = "#e06c65"
 yellow = "#dda06b"
-orange = "#d4915d"
-green = "#8ca9ca"
-cyan = "#7396be"
-blue = "#648ebd"
-magenta = "#b67e59"
-brown = "#ae7e60"
+orange = "#d88c55"
+green = "#7eb885"
+cyan = "#5cb5b2"
+blue = "#6f9ed4"
+magenta = "#c284b8"
+brown = "#b08062"
 
-bright_red = "#dda06b"
-bright_yellow = "#e8c097"
-bright_green = "#b4c5d6"
-bright_cyan = "#b4c5d6"
-bright_blue = "#7396be"
-bright_magenta = "#c98452"
+bright_red = "#f08a84"
+bright_yellow = "#ecc08e"
+bright_green = "#9cd1a2"
+bright_cyan = "#82cfc9"
+bright_blue = "#94bce8"
+bright_magenta = "#d8a3cf"
 
 icon_mark = "#7396be"
 splash_accent = "#7396be"

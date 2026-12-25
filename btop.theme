@@ -33,32 +33,32 @@ theme[meter_bg]="#382d26"
 theme[proc_misc]="#7396be"
 
 # CPU, Memory, Network, Proc box outline colors
-theme[cpu_box]="#7396be"
-theme[mem_box]="#8ca9ca"
-theme[net_box]="#dda06b"
-theme[proc_box]="#5a493e"
+theme[cpu_box]="#6f9ed4"
+theme[mem_box]="#7eb885"
+theme[net_box]="#5cb5b2"
+theme[proc_box]="#dda06b"
 
 # Box divider line and small boxes line color
 theme[div_line]="#5a493e"
 
-# Temperature graph color (Luminous Sky -> Sunlit Caprock -> Warm Terracotta)
-theme[temp_start]="#7396be"
+# Temperature graph color (Desert Sage -> Sunlit Caprock -> Canyon Crimson)
+theme[temp_start]="#7eb885"
 theme[temp_mid]="#dda06b"
-theme[temp_end]="#c98452"
+theme[temp_end]="#e06c65"
 
-# CPU graph colors (Zenith Cerulean -> Luminous Sky -> Misty Sky Ice)
-theme[cpu_start]="#648ebd"
-theme[cpu_mid]="#7396be"
-theme[cpu_end]="#b4c5d6"
+# CPU graph colors (Twilight Cerulean -> Mineral Turquoise -> Bright Sky)
+theme[cpu_start]="#6f9ed4"
+theme[cpu_mid]="#5cb5b2"
+theme[cpu_end]="#94bce8"
 
-# Mem/Disk free meter (Zenith Cerulean -> Powder Cerulean -> Misty Sky Ice)
-theme[free_start]="#648ebd"
-theme[free_mid]="#8ca9ca"
-theme[free_end]="#b4c5d6"
+# Mem/Disk free meter (Desert Sage -> Mineral Turquoise -> Bright Sage)
+theme[free_start]="#7eb885"
+theme[free_mid]="#5cb5b2"
+theme[free_end]="#9cd1a2"
 
-# Mem/Disk cached meter (Luminous Sky -> Powder Cerulean -> Sunlit Caprock)
-theme[cached_start]="#7396be"
-theme[cached_mid]="#8ca9ca"
+# Mem/Disk cached meter (Twilight Cerulean -> Dusk Violet -> Sunlit Caprock)
+theme[cached_start]="#6f9ed4"
+theme[cached_mid]="#c284b8"
 theme[cached_end]="#dda06b"
 
 # Mem/Disk available meter (Powder Cerulean -> Misty Sky Ice -> Horizon Ivory)

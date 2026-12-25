@@ -18,9 +18,9 @@ A dark desert theme for [Omarchy Linux](https://omarchy.org/) 4.6, drawn from la
 
 ## The basin
 
-Wind and dry seasons cut a wide valley into layered red stone. Two flat mesas rise on the east side of the basin. Afternoon light hits their upper ledges and turns the sandstone gold and terracotta. Below the cliffs, a dry wash winds past eroded mounds toward grey plateaus on the far horizon.
+Wind and dry seasons cut a wide valley into layered red stone. Two flat mesas rise on the east side of the basin. Late-day dusk light catches their upper ledges and turns the sandstone gold and terracotta. Below the cliffs, a dry wash winds past eroded mounds toward grey plateaus on the far horizon.
 
-Clear sky fills most of the view. It shifts from pale ivory near the left horizon to cool cerulean near the top. Thin white clouds cross the lower sky. In the foreground, a low rock outcrop casts deep umber shade over the valley floor. That warm shadow sets the dark desktop surfaces. The open sky and sunlit cliffs supply the accents.
+A deep twilight sky fills the upper view. It shifts from warm amber near the left horizon to deep dusk cerulean overhead. In the foreground, a low rock outcrop casts deep umber shade over the valley floor. That warm shadow sets the dark desktop surfaces, while the dusk sky, sandstone cliffs, and desert flora supply the semantic accents.
 
 ## Gallery
 
@@ -87,21 +87,21 @@ Primary text reaches 13.13:1 on the base canvas, which passes WCAG 2.1 AAA. Sele
 
 | Slot | Name | Hex | OKLCH | On canvas | On bar | Artwork source |
 |---|---|---|---|---|---|---|
-| `1` | Red | `#C98452` | `oklch(0.674 0.1077 55.7)` | 5.26:1 | 5.88:1 | Sunlit terracotta cliffs |
-| `2` | Green | `#8CA9CA` | `oklch(0.725 0.0580 251.9)` | 6.58:1 | 7.36:1 | Mid-sky powder cerulean |
+| `1` | Red | `#E06C65` | `oklch(0.667 0.1462 25.3)` | 4.95:1 | 5.54:1 | Canyon crimson clay |
+| `2` | Green | `#7EB885` | `oklch(0.729 0.0949 147.6)` | 6.92:1 | 7.74:1 | Desert sage |
 | `3` | Yellow | `#DDA06B` | `oklch(0.753 0.1003 61.4)` | 7.10:1 | 7.94:1 | Sunlit right mesa ridge |
-| `4` | Blue | `#648EBD` | `oklch(0.635 0.0850 251.9)` | 4.68:1 | 5.24:1 | Top-right zenith sky |
-| `5` | Magenta | `#B67E59` | `oklch(0.641 0.0867 54.0)` | 4.66:1 | 5.21:1 | Midground cinnamon ochre |
-| `6` | Cyan | `#7396BE` | `oklch(0.662 0.0715 252.2)` | 5.21:1 | 5.82:1 | Upper-mid cerulean sky |
+| `4` | Blue | `#6F9ED4` | `oklch(0.687 0.0950 252.6)` | 5.73:1 | 6.41:1 | Twilight cerulean sky |
+| `5` | Magenta | `#C284B8` | `oklch(0.693 0.1026 332.5)` | 5.55:1 | 6.21:1 | Dusk desert violet |
+| `6` | Cyan | `#5CB5B2` | `oklch(0.717 0.0857 192.5)` | 6.63:1 | 7.42:1 | Mineral turquoise |
 | `8` | Bright black | `#8E8C8E` | `oklch(0.642 0.0037 325.6)` | 4.79:1 | 5.36:1 | Far-left mesa haze |
-| `9` | Bright red | `#DDA06B` | `oklch(0.753 0.1003 61.4)` | 7.10:1 | 7.94:1 | Sunlit mesa caprock |
-| `10` | Bright green | `#B4C5D6` | `oklch(0.816 0.0304 248.2)` | 9.06:1 | 10.14:1 | Misty sky ice |
-| `11` | Bright yellow | `#E8C097` | `oklch(0.833 0.0710 67.3)` | 9.46:1 | 10.58:1 | Sunlit sandstone rim |
-| `12` | Bright blue | `#7396BE` | `oklch(0.662 0.0715 252.2)` | 5.21:1 | 5.82:1 | Luminous sky blue |
-| `13` | Bright magenta | `#C98452` | `oklch(0.674 0.1077 55.7)` | 5.26:1 | 5.88:1 | Warm terracotta cliffs |
-| `14` | Bright cyan | `#B4C5D6` | `oklch(0.816 0.0304 248.2)` | 9.06:1 | 10.14:1 | Misty sky ice |
-| `orange` | Orange | `#D4915D` | `oklch(0.712 0.1060 57.8)` | 6.10:1 | 6.82:1 | Warm cliff strata |
-| `brown` | Brown | `#AE7E60` | `oklch(0.634 0.0735 53.0)` | 4.54:1 | 5.07:1 | Valley floor sandstone |
+| `9` | Bright red | `#F08A84` | `oklch(0.741 0.1253 24.1)` | 6.61:1 | 7.39:1 | Bright canyon clay |
+| `10` | Bright green | `#9CD1A2` | `oklch(0.811 0.0856 147.7)` | 9.18:1 | 10.27:1 | Pale desert sage |
+| `11` | Bright yellow | `#ECC08E` | `oklch(0.835 0.0824 69.9)` | 9.52:1 | 10.65:1 | Sunlit sandstone rim |
+| `12` | Bright blue | `#94BCE8` | `oklch(0.782 0.0764 251.2)` | 8.09:1 | 9.05:1 | Bright twilight sky |
+| `13` | Bright magenta | `#D8A3CF` | `oklch(0.778 0.0852 332.3)` | 7.66:1 | 8.57:1 | Soft dusk violet |
+| `14` | Bright cyan | `#82CFC9` | `oklch(0.803 0.0769 189.4)` | 8.93:1 | 9.98:1 | Pale turquoise mist |
+| `orange` | Orange | `#D88C55` | `oklch(0.707 0.1168 55.4)` | 5.94:1 | 6.65:1 | Warm cliff strata |
+| `brown` | Brown | `#B08062` | `oklch(0.640 0.0733 53.0)` | 4.65:1 | 5.21:1 | Valley floor sandstone |
 
 In the Ghostty theme, slot `0` is `#382D26` (roasted umber). Slots `7` and `15` are `#F0E8D8` (horizon ivory) and `#E8ECF0` (cloud wisp).
 
