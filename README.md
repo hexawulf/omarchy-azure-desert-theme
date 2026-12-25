@@ -2,14 +2,14 @@
 
 # Azure Desert — 蒼漠澄空
 
-A sky-dominant desert dark theme for [Omarchy Linux](https://omarchy.org/) 4.6, anchored to stratified sandstone mesas under a wide cerulean sky. It includes a 60 fps zoom intro, a standalone [Ghostty](https://ghostty.org/) theme, and a pixel-art [Fastfetch](https://github.com/fastfetch-cli/fastfetch) layout.
+A sky-dominant desert dark theme for [Omarchy Linux](https://omarchy.org/) 4.6, anchored to stratified sandstone mesas under a wide cerulean sky. It includes an animated wallpaper and intro, a standalone [Ghostty](https://ghostty.org/) theme, and a pixel-art [Fastfetch](https://github.com/fastfetch-cli/fastfetch) layout.
 
 [![Omarchy 4.6](https://img.shields.io/badge/Omarchy-4.6-7396BE?style=flat-square&labelColor=28201B)](https://omarchy.org/)
 [![Dark theme](https://img.shields.io/badge/Mode-Desert%20Dark-DDA06B?style=flat-square&labelColor=28201B)](#color-palette)
 [![WCAG 2.1 checked](https://img.shields.io/badge/WCAG%202.1-AAA%20text-8CA9CA?style=flat-square&labelColor=28201B)](#color-palette)
 [![Ghostty theme](https://img.shields.io/badge/Ghostty-Theme-5E88B7?style=flat-square&labelColor=28201B)](#ghostty-theme)
 [![Fastfetch layout](https://img.shields.io/badge/Fastfetch-Pixel%20Art-C98452?style=flat-square&labelColor=28201B)](#fastfetch-layout)
-[![Zoom intro](https://img.shields.io/badge/Intro-60%20fps%20Zoom-B37B56?style=flat-square&labelColor=28201B)](#zoom-intro)
+[![Animated wallpaper](https://img.shields.io/badge/Wallpaper-Animated%20Loop-B37B56?style=flat-square&labelColor=28201B)](#animated-wallpaper-and-intro)
 [![MIT License](https://img.shields.io/badge/License-MIT-8E8C8E?style=flat-square&labelColor=28201B)](LICENSE)
 
 </div>
@@ -28,15 +28,35 @@ Overhead, clear air fills most of the view. The sky deepens from pale ivory near
 |---|---|
 | ![Ghostty coding workspace](screenshots/ghostty-coding.png) | ![Tiled workflow with Omarchy menu](screenshots/workflow-tiled.png) |
 
-### Zoom intro preview
+### Animated wallpaper and intro
 
-The intro starts at 1.12x on the sunlit eastern mesas and eases out for 5 seconds. The last frame matches the wallpaper without a jump.
+A single small gust of sunlit desert dust rises along the lower-left valley floor, curls through the canyon shadow, and clears completely. The sky, clouds, and eastern mesas stay still. The clip is 8 seconds long, runs at 2560x1440 with no sound, and starts and ends on the exact wallpaper. You can [turn the animated wallpaper off or on](#turn-the-animated-wallpaper-on-or-off) with one command.
 
-![Zoom intro preview](screenshots/zoom-preview.webp)
+![Animated wallpaper and intro preview](screenshots/loop-preview.webp)
 
 ### Palette card
 
 ![Azure Desert palette card](screenshots/palette.png)
+
+## Turn the animated wallpaper on or off
+
+Copy one of these commands into a terminal. You do not need to download anything first.
+
+**Off** (show the still wallpaper):
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/hexawulf/omarchy-theme-extras/main/loop.sh | bash -s off
+```
+
+**On** (play the animated wallpaper again):
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/hexawulf/omarchy-theme-extras/main/loop.sh | bash -s on
+```
+
+The switch works for every Omarchy theme with an animated wallpaper. It stays set after a restart, a theme change, or a theme update. The intro still plays once.
+
+**Power use:** The animated wallpaper plays all the time, like the ones in the stock Omarchy themes. It stops behind a fullscreen window. On a desktop with a GeForce RTX 2080 Ti, the graphics card used about 90 W with the animation and about 50 W with the still wallpaper. Other graphics cards can differ. The [Omarchy manual](https://github.com/omacom/omarchy/blob/HEAD/manual/40-backgrounds.md) says that laptops on battery show the still wallpaper.
 
 ## Color palette
 
@@ -166,17 +186,11 @@ The compact layout uses 61 columns and 18 rows. It fits half of a 1366x768 lapto
 
 To return to the full layout, run the same command without `--compact`.
 
-### Zoom intro
+### Intro and animated wallpaper
 
-You do not need to install the intro. Omarchy plays `backgrounds/intros/01-azure-desert.mp4` automatically at login and on theme switches.
+You do not need to install the intro or the animated wallpaper. Omarchy plays `backgrounds/intros/01-azure-desert.mp4` once at login and on theme switches, then loops `backgrounds/loops/01-azure-desert.mp4`.
 
-To render the intro at another size, use `render-intro.sh`. It requires `ffmpeg`. This command replaces the installed video with a 4K render:
-
-```bash
-./render-intro.sh azure-desert --res 3840x2160
-```
-
-To disable all Omarchy intros, run `omarchy theme bg intro disable`.
+To disable all Omarchy intros, run `omarchy theme bg intro disable`. To render an optional zoom intro with `ffmpeg` instead, run `./render-intro.sh azure-desert --res 3840x2160`.
 
 ### Remove the extras
 
@@ -194,14 +208,17 @@ To disable all Omarchy intros, run `omarchy theme bg intro disable`.
 | `btop.theme` | Colors and sky-to-sandstone gradients for btop |
 | `chromium.theme` | Window frame color for Chromium |
 | `backgrounds/01-azure-desert.jpeg` | Wallpaper, 2720x1530 |
-| `backgrounds/intros/01-azure-desert.mp4` | Zoom intro, 2560x1440, 60 fps, 5 seconds |
+| `backgrounds/intros/01-azure-desert.mp4` | Dust-gust intro, 2560x1440, 24 fps, 8 seconds |
+| `backgrounds/loops/01-azure-desert.mp4` | Animated wallpaper, 2560x1440, 24 fps, 8 seconds |
 | `extras/ghostty/Azure Desert` | Standalone Ghostty 16-color theme |
 | `extras/fastfetch/` | Full and compact pixel-art Fastfetch layouts |
 | `preview.png` | Desktop preview image for the Omarchy Marketplace |
-| `screenshots/` | Desktop, coding, workflow, compact Fastfetch, palette card, and zoom previews |
+| `screenshots/` | Desktop, coding, workflow, compact Fastfetch, palette card, and loop previews |
 
 ## Credits and license
 
 Artwork: `蒼漠澄空 / Azure Desert` (`backgrounds/01-azure-desert.jpeg`).
+
+Google Veo 3.1 generated the 1080p dust-gust motion from this wallpaper. Local Lanczos upscaling and wallpaper-locked compositing produced the final 2560x1440 clip.
 
 Created by **Erling Wulf Weinreich (0xWulf)** (`dev@0xwulf.dev`) for [Omarchy Linux](https://omarchy.org/), [Ghostty](https://ghostty.org/), and [Fastfetch](https://github.com/fastfetch-cli/fastfetch). Licensed under the [MIT License](LICENSE).
