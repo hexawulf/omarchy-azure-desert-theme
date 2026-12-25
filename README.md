@@ -165,7 +165,7 @@ theme = Azure Desert
 
 ### Fastfetch layout
 
-The layout renders the mesas and cerulean sky as 36x32 true-color half-block pixel art. It needs a Nerd Font and a terminal with true color.
+The layout renders a desert rover robot on sunlit sand under a cerulean sky as 36x32 true-color half-block pixel art. It needs a Nerd Font and a terminal with true color.
 
 ```bash
 ./fastfetch-theme.sh install azure-desert --dry-run
