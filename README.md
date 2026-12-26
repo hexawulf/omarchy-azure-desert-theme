@@ -4,6 +4,8 @@
 
 A dark desert theme for [Omarchy Linux](https://omarchy.org/) 4.6, drawn from layered sandstone mesas under a wide cerulean sky. It includes an animated wallpaper and intro, a standalone [Ghostty](https://ghostty.org/) theme, and a pixel-art [Fastfetch](https://github.com/fastfetch-cli/fastfetch) layout.
 
+[![Listed on Omarchy Theme Marketplace](https://themes.omarchy.org/badge-logo.svg)](https://themes.omarchy.org/themes/azure-desert)
+
 [![Omarchy 4.6](https://img.shields.io/badge/Omarchy-4.6-7396BE?style=flat-square&labelColor=28201B)](https://omarchy.org/)
 [![Dark theme](https://img.shields.io/badge/Mode-Desert%20Dark-DDA06B?style=flat-square&labelColor=28201B)](#color-palette)
 [![WCAG 2.1 checked](https://img.shields.io/badge/WCAG%202.1-AAA%20text-8CA9CA?style=flat-square&labelColor=28201B)](#color-palette)
